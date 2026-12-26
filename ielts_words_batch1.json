@@ -1,0 +1,3005 @@
+{
+  "source_tag": "Postgraduate-IELTS-Batch1",
+  "words": [
+    {
+      "word": "abandon",
+      "phonetic": "/əˈbændən/",
+      "en_definition": "To abandon a plan or place means to leave it behind or **stop continuing** with it.",
+      "synonyms": [
+        {
+          "word": "desert",
+          "note": "leave someone or something behind"
+        },
+        {
+          "word": "forsake",
+          "note": "formal and stronger"
+        },
+        {
+          "word": "discard",
+          "note": "get rid of something no longer needed"
+        }
+      ],
+      "zh_definition": "放弃；遗弃",
+      "examples": [
+        "Researchers had to abandon the experiment when the equipment failed."
+      ],
+      "clues": {
+        "root_hint": "ban- (control) -> abandoned, abandonment",
+        "confusable": [
+          "abundant"
+        ],
+        "topic_cluster": "Research"
+      }
+    },
+    {
+      "word": "abstract",
+      "phonetic": "/ˈæbstrækt/",
+      "en_definition": "An abstract idea is **general and theoretical**, rather than tied to one concrete example.",
+      "synonyms": [
+        {
+          "word": "theoretical",
+          "note": "based on ideas rather than practice"
+        },
+        {
+          "word": "conceptual",
+          "note": "relating to concepts"
+        },
+        {
+          "word": "general",
+          "note": "not specific"
+        }
+      ],
+      "zh_definition": "抽象的；理论的",
+      "examples": [
+        "The essay moves from abstract principles to real social problems."
+      ],
+      "clues": {
+        "root_hint": "ab- (away) + tract- (draw) -> attract, extract, subtract",
+        "confusable": [
+          "distract"
+        ],
+        "topic_cluster": "Academia"
+      }
+    },
+    {
+      "word": "absurd",
+      "phonetic": "/əbˈsɜːd/",
+      "en_definition": "If something is absurd, it is **ridiculous** and difficult to believe.",
+      "synonyms": [
+        {
+          "word": "ridiculous",
+          "note": "causing laughter or disbelief"
+        },
+        {
+          "word": "nonsensical",
+          "note": "lacking reason"
+        },
+        {
+          "word": "preposterous",
+          "note": "formal and extreme"
+        }
+      ],
+      "zh_definition": "荒谬的；可笑的",
+      "examples": [
+        "The claim that one diet can solve all health problems is absurd."
+      ],
+      "clues": {
+        "root_hint": "surdus (deaf) -> absurdity",
+        "confusable": [
+          "abundant"
+        ],
+        "topic_cluster": "Argument"
+      }
+    },
+    {
+      "word": "abundant",
+      "phonetic": "/əˈbʌndənt/",
+      "en_definition": "Something abundant exists in **large quantities** or is easy to find.",
+      "synonyms": [
+        {
+          "word": "plentiful",
+          "note": "more than enough"
+        },
+        {
+          "word": "ample",
+          "note": "enough for a purpose"
+        },
+        {
+          "word": "prolific",
+          "note": "producing much"
+        }
+      ],
+      "zh_definition": "丰富的；充裕的",
+      "examples": [
+        "The region has abundant sunshine but limited fresh water."
+      ],
+      "clues": {
+        "root_hint": "ab- (away) + und- (wave) -> abound, redundancy",
+        "confusable": [
+          "abandon"
+        ],
+        "topic_cluster": "Environment"
+      }
+    },
+    {
+      "word": "accelerate",
+      "phonetic": "/əkˈseləreɪt/",
+      "en_definition": "To accelerate a process means to make it **happen faster** or increase in speed.",
+      "synonyms": [
+        {
+          "word": "speed up",
+          "note": "plain phrase"
+        },
+        {
+          "word": "expedite",
+          "note": "formal: make a process quick"
+        },
+        {
+          "word": "hasten",
+          "note": "make something happen sooner"
+        }
+      ],
+      "zh_definition": "加速；促进",
+      "examples": [
+        "New technology may accelerate the spread of renewable energy."
+      ],
+      "clues": {
+        "root_hint": "celer- (swift) -> celerity, acceleration",
+        "confusable": [
+          "exaggerate"
+        ],
+        "topic_cluster": "Technology"
+      }
+    },
+    {
+      "word": "accessible",
+      "phonetic": "/əkˈsesəbəl/",
+      "en_definition": "Something accessible is easy to **reach, understand, or obtain**.",
+      "synonyms": [
+        {
+          "word": "available",
+          "note": "ready to use"
+        },
+        {
+          "word": "approachable",
+          "note": "easy to talk to or reach"
+        },
+        {
+          "word": "reachable",
+          "note": "physically or digitally obtainable"
+        }
+      ],
+      "zh_definition": "可获得的；易理解的",
+      "examples": [
+        "Online libraries make academic sources accessible to remote students."
+      ],
+      "clues": {
+        "root_hint": "access- (approach) -> accessible, accessibility",
+        "confusable": [
+          "accessible"
+        ],
+        "topic_cluster": "Education"
+      }
+    },
+    {
+      "word": "accompany",
+      "phonetic": "/əˈkʌmpəni/",
+      "en_definition": "To accompany someone or something means to go **together with** them or happen alongside.",
+      "synonyms": [
+        {
+          "word": "attend",
+          "note": "be present with"
+        },
+        {
+          "word": "companion",
+          "note": "a person who accompanies"
+        },
+        {
+          "word": "follow",
+          "note": "come after"
+        }
+      ],
+      "zh_definition": "陪伴；伴随",
+      "examples": [
+        "Climate change often accompanies rapid industrial growth."
+      ],
+      "clues": {
+        "root_hint": "com- (together) + pan- (bread) -> company, companion",
+        "confusable": [
+          "accomplish"
+        ],
+        "topic_cluster": "Environment"
+      }
+    },
+    {
+      "word": "accomplish",
+      "phonetic": "/əˈkʌmplɪʃ/",
+      "en_definition": "To accomplish a task means to **succeed in doing** it.",
+      "synonyms": [
+        {
+          "word": "achieve",
+          "note": "reach a goal"
+        },
+        {
+          "word": "complete",
+          "note": "finish something"
+        },
+        {
+          "word": "fulfil",
+          "note": "satisfy a requirement"
+        }
+      ],
+      "zh_definition": "完成；实现",
+      "examples": [
+        "The team accomplished more in six months than in the previous year."
+      ],
+      "clues": {
+        "root_hint": "com- + plen- (full) -> complete, supplement",
+        "confusable": [
+          "accompany"
+        ],
+        "topic_cluster": "Work"
+      }
+    },
+    {
+      "word": "accurate",
+      "phonetic": "/ˈækjərət/",
+      "en_definition": "An accurate account or measurement is **correct** and free from serious error.",
+      "synonyms": [
+        {
+          "word": "precise",
+          "note": "exact in detail"
+        },
+        {
+          "word": "exact",
+          "note": "correct in every detail"
+        },
+        {
+          "word": "reliable",
+          "note": "can be trusted"
+        }
+      ],
+      "zh_definition": "准确的；精确的",
+      "examples": [
+        "The survey provides an accurate picture of consumer habits."
+      ],
+      "clues": {
+        "root_hint": "cur- (care) -> cure, curious, secure",
+        "confusable": [
+          "accuse"
+        ],
+        "topic_cluster": "Research"
+      }
+    },
+    {
+      "word": "acquire",
+      "phonetic": "/əˈkwaɪə/",
+      "en_definition": "To acquire knowledge or a skill means to **gain** it over time.",
+      "synonyms": [
+        {
+          "word": "obtain",
+          "note": "get something"
+        },
+        {
+          "word": "develop",
+          "note": "gradually gain"
+        },
+        {
+          "word": "secure",
+          "note": "get with effort"
+        }
+      ],
+      "zh_definition": "获得；习得",
+      "examples": [
+        "Children acquire language mainly through daily interaction."
+      ],
+      "clues": {
+        "root_hint": "quir- (seek) -> inquiry, require, acquire",
+        "confusable": [
+          "require"
+        ],
+        "topic_cluster": "Education"
+      }
+    },
+    {
+      "word": "adapt",
+      "phonetic": "/əˈdæpt/",
+      "en_definition": "To adapt to new conditions means to **change** so that you can deal with them.",
+      "synonyms": [
+        {
+          "word": "adjust",
+          "note": "make small changes"
+        },
+        {
+          "word": "adjust",
+          "note": "alter to fit"
+        },
+        {
+          "word": "accommodate",
+          "note": "fit to new needs"
+        }
+      ],
+      "zh_definition": "适应；调整",
+      "examples": [
+        "Many species cannot adapt fast enough to rising temperatures."
+      ],
+      "clues": {
+        "root_hint": "apt- (fit) -> adapt, aptitude, attitude",
+        "confusable": [
+          "adopt"
+        ],
+        "topic_cluster": "Environment"
+      }
+    },
+    {
+      "word": "adequate",
+      "phonetic": "/ˈædɪkwət/",
+      "en_definition": "Something adequate is **enough** or acceptable for a particular purpose.",
+      "synonyms": [
+        {
+          "word": "sufficient",
+          "note": "enough in formal use"
+        },
+        {
+          "word": "enough",
+          "note": "plain word"
+        },
+        {
+          "word": "passable",
+          "note": "acceptable but not excellent"
+        }
+      ],
+      "zh_definition": "足够的；适当的",
+      "examples": [
+        "The report did not provide adequate evidence for its conclusion."
+      ],
+      "clues": {
+        "root_hint": "aequ- (equal) -> equal, equate, adequate",
+        "confusable": [
+          "inadequate"
+        ],
+        "topic_cluster": "Research"
+      }
+    },
+    {
+      "word": "adjacent",
+      "phonetic": "/əˈdʒeɪsənt/",
+      "en_definition": "Something adjacent lies **next to** or close to another thing.",
+      "synonyms": [
+        {
+          "word": "neighbouring",
+          "note": "nearby"
+        },
+        {
+          "word": "next to",
+          "note": "plain phrase"
+        },
+        {
+          "word": "bordering",
+          "note": "sharing a boundary"
+        }
+      ],
+      "zh_definition": "邻近的；毗连的",
+      "examples": [
+        "The factory released chemicals into the adjacent river."
+      ],
+      "clues": {
+        "root_hint": "jac- (throw) -> adjacent, inject, project",
+        "confusable": [
+          "adjective"
+        ],
+        "topic_cluster": "Environment"
+      }
+    },
+    {
+      "word": "advocate",
+      "phonetic": "/ˈædvəkeɪt/",
+      "en_definition": "To advocate a policy means to **publicly support** or recommend it.",
+      "synonyms": [
+        {
+          "word": "support",
+          "note": "plain word"
+        },
+        {
+          "word": "champion",
+          "note": "defend strongly"
+        },
+        {
+          "word": "promote",
+          "note": "help develop"
+        }
+      ],
+      "zh_definition": "提倡；拥护",
+      "examples": [
+        "Many economists advocate government investment in public transport."
+      ],
+      "clues": {
+        "root_hint": "voc- (call) -> vocal, invoke, advocate",
+        "confusable": [
+          "advocate"
+        ],
+        "topic_cluster": "Society"
+      }
+    },
+    {
+      "word": "aesthetic",
+      "phonetic": "/iːsˈθetɪk/",
+      "en_definition": "Aesthetic quality relates to how something looks or **pleases the senses**.",
+      "synonyms": [
+        {
+          "word": "artistic",
+          "note": "relating to art or beauty"
+        },
+        {
+          "word": "visual",
+          "note": "connected with sight"
+        },
+        {
+          "word": "decorative",
+          "note": "meant to look attractive"
+        }
+      ],
+      "zh_definition": "美学的；审美的",
+      "examples": [
+        "The design balances practical use with aesthetic appeal."
+      ],
+      "clues": {
+        "root_hint": "aisthetikos (perceptible) -> aesthetics",
+        "confusable": [
+          "energetic"
+        ],
+        "topic_cluster": "Culture"
+      }
+    },
+    {
+      "word": "aggregate",
+      "phonetic": "/ˈæɡrɪɡət/",
+      "en_definition": "An aggregate amount is the total **brought together** from separate parts.",
+      "synonyms": [
+        {
+          "word": "total",
+          "note": "whole amount"
+        },
+        {
+          "word": "combined",
+          "note": "joined together"
+        },
+        {
+          "word": "overall",
+          "note": "general rather than local"
+        }
+      ],
+      "zh_definition": "合计的；聚合的",
+      "examples": [
+        "The aggregate score combines results from both tests."
+      ],
+      "clues": {
+        "root_hint": "greg- (flock) -> congregation, segregate",
+        "confusable": [
+          "aggregate"
+        ],
+        "topic_cluster": "Data"
+      }
+    },
+    {
+      "word": "alien",
+      "phonetic": "/ˈeɪliən/",
+      "en_definition": "Something alien to a person is **foreign** or unfamiliar to their experience.",
+      "synonyms": [
+        {
+          "word": "foreign",
+          "note": "from outside"
+        },
+        {
+          "word": "exotic",
+          "note": "unusual from another place"
+        },
+        {
+          "word": "strange",
+          "note": "unfamiliar"
+        }
+      ],
+      "zh_definition": "外来的；陌生的",
+      "examples": [
+        "The system may feel alien to users raised on older software."
+      ],
+      "clues": {
+        "root_hint": "ali- (other) -> alien, alias, alibi",
+        "confusable": [
+          "align"
+        ],
+        "topic_cluster": "Technology"
+      }
+    },
+    {
+      "word": "allocate",
+      "phonetic": "/ˈæləkeɪt/",
+      "en_definition": "To allocate resources means to **divide and give** them for a particular purpose.",
+      "synonyms": [
+        {
+          "word": "assign",
+          "note": "give for a task"
+        },
+        {
+          "word": "distribute",
+          "note": "share out"
+        },
+        {
+          "word": "devote",
+          "note": "give time or resources"
+        }
+      ],
+      "zh_definition": "分配；拨出",
+      "examples": [
+        "Cities must allocate more funds to low-carbon transport."
+      ],
+      "clues": {
+        "root_hint": "loc- (place) -> local, locate, allocate",
+        "confusable": [
+          "alleviate"
+        ],
+        "topic_cluster": "Economy"
+      }
+    },
+    {
+      "word": "alter",
+      "phonetic": "/ˈɔːltə/",
+      "en_definition": "To alter something means to **change** it, often in a limited way.",
+      "synonyms": [
+        {
+          "word": "modify",
+          "note": "make partial changes"
+        },
+        {
+          "word": "adjust",
+          "note": "alter to fit"
+        },
+        {
+          "word": "transform",
+          "note": "change more completely"
+        }
+      ],
+      "zh_definition": "改变；修改",
+      "examples": [
+        "The treaty would alter the way fishing quotas are managed."
+      ],
+      "clues": {
+        "root_hint": "alter- (other) -> alternate, alternative",
+        "confusable": [
+          "alert"
+        ],
+        "topic_cluster": "Policy"
+      }
+    },
+    {
+      "word": "ambiguity",
+      "phonetic": "/ˌæmbɪˈɡjuːəti/",
+      "en_definition": "Ambiguity is the quality of having more than one possible **meaning** or interpretation.",
+      "synonyms": [
+        {
+          "word": "uncertainty",
+          "note": "lack of clarity"
+        },
+        {
+          "word": "vagueness",
+          "note": "not clearly stated"
+        },
+        {
+          "word": "equivocation",
+          "note": "deliberately unclear wording"
+        }
+      ],
+      "zh_definition": "含糊；歧义",
+      "examples": [
+        "The ambiguity of the term makes the argument hard to evaluate."
+      ],
+      "clues": {
+        "root_hint": "ambi- (both) -> ambiguous, ambidextrous",
+        "confusable": [
+          "ambition"
+        ],
+        "topic_cluster": "Language"
+      }
+    },
+    {
+      "word": "analogous",
+      "phonetic": "/əˈnæləɡəs/",
+      "en_definition": "If two things are analogous, they are **similar** in certain important ways.",
+      "synonyms": [
+        {
+          "word": "similar",
+          "note": "plain word"
+        },
+        {
+          "word": "comparable",
+          "note": "able to be compared"
+        },
+        {
+          "word": "parallel",
+          "note": "closely corresponding"
+        }
+      ],
+      "zh_definition": "类似的；可比拟的",
+      "examples": [
+        "The brain’s storage system is analogous to a digital library."
+      ],
+      "clues": {
+        "root_hint": "analog- (proportion) -> analogy, analogue",
+        "confusable": [
+          "analysis"
+        ],
+        "topic_cluster": "Research"
+      }
+    },
+    {
+      "word": "analytical",
+      "phonetic": "/ˌænəˈlɪtɪkəl/",
+      "en_definition": "Analytical thinking involves **breaking information down** into parts to understand it.",
+      "synonyms": [
+        {
+          "word": "logical",
+          "note": "clear reasoning"
+        },
+        {
+          "word": "systematic",
+          "note": "organized"
+        },
+        {
+          "word": "critical",
+          "note": "careful judgment"
+        }
+      ],
+      "zh_definition": "分析的；善于分析的",
+      "examples": [
+        "The study requires analytical skills to compare large data sets."
+      ],
+      "clues": {
+        "root_hint": "lyt- (loosen) -> analysis, analyse, paralyse",
+        "confusable": [
+          "analytical"
+        ],
+        "topic_cluster": "Research"
+      }
+    },
+    {
+      "word": "annotate",
+      "phonetic": "/ˈænəteɪt/",
+      "en_definition": "To annotate a text means to add **notes** explaining its meaning.",
+      "synonyms": [
+        {
+          "word": "comment",
+          "note": "add remarks"
+        },
+        {
+          "word": "explain",
+          "note": "make clear"
+        },
+        {
+          "word": "gloss",
+          "note": "provide brief explanations"
+        }
+      ],
+      "zh_definition": "注释；评注",
+      "examples": [
+        "Students annotate the article to mark main claims and examples."
+      ],
+      "clues": {
+        "root_hint": "not- (mark) -> note, notice, annotate",
+        "confusable": [
+          "annotate"
+        ],
+        "topic_cluster": "Education"
+      }
+    },
+    {
+      "word": "anticipate",
+      "phonetic": "/ænˈtɪsɪpeɪt/",
+      "en_definition": "To anticipate something means to expect it and prepare for it in advance.",
+      "synonyms": [
+        {
+          "word": "foresee",
+          "note": "see in advance"
+        },
+        {
+          "word": "expect",
+          "note": "regard as likely"
+        },
+        {
+          "word": "predict",
+          "note": "say what will happen"
+        }
+      ],
+      "zh_definition": "预期；预料",
+      "examples": [
+        "Planners should anticipate growth in demand for online services."
+      ],
+      "clues": {
+        "root_hint": "anti- (before) + cip- (take) -> anticipate, participant",
+        "confusable": [
+          "participate"
+        ],
+        "topic_cluster": "Planning"
+      }
+    },
+    {
+      "word": "apparent",
+      "phonetic": "/əˈpærənt/",
+      "en_definition": "Something apparent is easy to see or understand, though it may not be fully proven.",
+      "synonyms": [
+        {
+          "word": "obvious",
+          "note": "easy to see"
+        },
+        {
+          "word": "evident",
+          "note": "supported by signs"
+        },
+        {
+          "word": "clear",
+          "note": "plain"
+        }
+      ],
+      "zh_definition": "明显的；表面上的",
+      "examples": [
+        "The apparent decline in bee populations has been linked to pesticide use."
+      ],
+      "clues": {
+        "root_hint": "par- (appear) -> appear, apparent, transparent",
+        "confusable": [
+          "appeal"
+        ],
+        "topic_cluster": "Observation"
+      }
+    },
+    {
+      "word": "appreciate",
+      "phonetic": "/əˈpriːʃieɪt/",
+      "en_definition": "To appreciate something means to recognise its value, or to understand it fully.",
+      "synonyms": [
+        {
+          "word": "recognise",
+          "note": "accept value"
+        },
+        {
+          "word": "value",
+          "note": "think highly of"
+        },
+        {
+          "word": "comprehend",
+          "note": "understand"
+        }
+      ],
+      "zh_definition": "欣赏；理解；感激",
+      "examples": [
+        "Readers may appreciate the complexity of the argument after several drafts."
+      ],
+      "clues": {
+        "root_hint": "pretium (price) -> price, precious, appreciate",
+        "confusable": [
+          "appropriate"
+        ],
+        "topic_cluster": "Culture"
+      }
+    },
+    {
+      "word": "appropriate",
+      "phonetic": "/əˈprəʊpriət/",
+      "en_definition": "Something appropriate is **suitable** for a particular situation or purpose.",
+      "synonyms": [
+        {
+          "word": "suitable",
+          "note": "right for purpose"
+        },
+        {
+          "word": "proper",
+          "note": "correct by convention"
+        },
+        {
+          "word": "fitting",
+          "note": "suited to context"
+        }
+      ],
+      "zh_definition": "适当的；合适的",
+      "examples": [
+        "The survey did not use an appropriate sample for rural households."
+      ],
+      "clues": {
+        "root_hint": "propri- (own) -> proper, property, appropriate",
+        "confusable": [
+          "appreciate"
+        ],
+        "topic_cluster": "Argument"
+      }
+    },
+    {
+      "word": "approximate",
+      "phonetic": "/əˈprɒksɪmət/",
+      "en_definition": "An approximate number or description is **close to** the real one but not exact.",
+      "synonyms": [
+        {
+          "word": "rough",
+          "note": "not exact"
+        },
+        {
+          "word": "estimated",
+          "note": "calculated roughly"
+        },
+        {
+          "word": "near",
+          "note": "close in amount"
+        }
+      ],
+      "zh_definition": "近似的；大约的",
+      "examples": [
+        "The report gives an approximate figure for annual carbon emissions."
+      ],
+      "clues": {
+        "root_hint": "proxim- (near) -> proximity, approximate",
+        "confusable": [
+          "appropriate"
+        ],
+        "topic_cluster": "Data"
+      }
+    },
+    {
+      "word": "arbitrary",
+      "phonetic": "/ˈɑːbɪtrəri/",
+      "en_definition": "An arbitrary choice is based on personal preference rather than reason or system.",
+      "synonyms": [
+        {
+          "word": "random",
+          "note": "without pattern"
+        },
+        {
+          "word": "subjective",
+          "note": "based on opinion"
+        },
+        {
+          "word": "unprincipled",
+          "note": "without rules"
+        }
+      ],
+      "zh_definition": "任意的；武断的",
+      "examples": [
+        "The sample selection was arbitrary and did not represent the whole city."
+      ],
+      "clues": {
+        "root_hint": "arbiter (judge) -> arbitrate, arbitrary",
+        "confusable": [
+          "arbitrary"
+        ],
+        "topic_cluster": "Research"
+      }
+    },
+    {
+      "word": "articulate",
+      "phonetic": "/ɑːˈtɪkjələt/",
+      "en_definition": "If you are articulate, you can express ideas **clearly and effectively**.",
+      "synonyms": [
+        {
+          "word": "expressive",
+          "note": "good at conveying meaning"
+        },
+        {
+          "word": "eloquent",
+          "note": "fluent and persuasive"
+        },
+        {
+          "word": "clear",
+          "note": "easy to understand"
+        }
+      ],
+      "zh_definition": "表达清晰的",
+      "examples": [
+        "The speaker gave an articulate defence of renewable energy."
+      ],
+      "clues": {
+        "root_hint": "articulus (joint) -> article, articulate",
+        "confusable": [
+          "artificial"
+        ],
+        "topic_cluster": "Communication"
+      }
+    },
+    {
+      "word": "aspect",
+      "phonetic": "/ˈæspekt/",
+      "en_definition": "An aspect is one **part or feature** of a larger subject.",
+      "synonyms": [
+        {
+          "word": "feature",
+          "note": "distinctive part"
+        },
+        {
+          "word": "dimension",
+          "note": "side or angle"
+        },
+        {
+          "word": "facet",
+          "note": "one aspect of a problem"
+        }
+      ],
+      "zh_definition": "方面；特征",
+      "examples": [
+        "Researchers examined the social aspect of urban gardening."
+      ],
+      "clues": {
+        "root_hint": "spec- (look) -> inspect, respect, aspect",
+        "confusable": [
+          "expect"
+        ],
+        "topic_cluster": "Research"
+      }
+    },
+    {
+      "word": "assemble",
+      "phonetic": "/əˈsembəl/",
+      "en_definition": "To assemble people or parts means to gather them together into a group or whole.",
+      "synonyms": [
+        {
+          "word": "gather",
+          "note": "bring together"
+        },
+        {
+          "word": "collect",
+          "note": "bring items together"
+        },
+        {
+          "word": "compile",
+          "note": "gather information"
+        }
+      ],
+      "zh_definition": "集合；组装",
+      "examples": [
+        "The committee assembled evidence from five independent studies."
+      ],
+      "clues": {
+        "root_hint": "simul- (same) -> similar, simulate, assemble",
+        "confusable": [
+          "resemble"
+        ],
+        "topic_cluster": "Research"
+      }
+    },
+    {
+      "word": "assess",
+      "phonetic": "/əˈses/",
+      "en_definition": "To assess something means to judge its quality, value, or importance carefully.",
+      "synonyms": [
+        {
+          "word": "evaluate",
+          "note": "formal judgment"
+        },
+        {
+          "word": "measure",
+          "note": "quantify"
+        },
+        {
+          "word": "appraise",
+          "note": "judge value"
+        }
+      ],
+      "zh_definition": "评估；评价",
+      "examples": [
+        "Teachers assess reading progress through regular tests."
+      ],
+      "clues": {
+        "root_hint": "assidere (sit beside) -> assess, session",
+        "confusable": [
+          "asset"
+        ],
+        "topic_cluster": "Education"
+      }
+    },
+    {
+      "word": "assumption",
+      "phonetic": "/əˈsʌmpʃən/",
+      "en_definition": "An assumption is a belief taken for granted without proof.",
+      "synonyms": [
+        {
+          "word": "presumption",
+          "note": "assumed beforehand"
+        },
+        {
+          "word": "premise",
+          "note": "starting belief"
+        },
+        {
+          "word": "supposition",
+          "note": "uncertain belief"
+        }
+      ],
+      "zh_definition": "假设；假定",
+      "examples": [
+        "The argument rests on the assumption that income will rise steadily."
+      ],
+      "clues": {
+        "root_hint": "sumpt- (take) -> assume, consume, assumption",
+        "confusable": [
+          "assumption"
+        ],
+        "topic_cluster": "Logic"
+      }
+    },
+    {
+      "word": "attain",
+      "phonetic": "/əˈteɪn/",
+      "en_definition": "To attain something means to reach or achieve it after effort.",
+      "synonyms": [
+        {
+          "word": "achieve",
+          "note": "reach a goal"
+        },
+        {
+          "word": "reach",
+          "note": "get to"
+        },
+        {
+          "word": "secure",
+          "note": "obtain with effort"
+        }
+      ],
+      "zh_definition": "达到；获得",
+      "examples": [
+        "Few regions attain complete independence from fossil fuels."
+      ],
+      "clues": {
+        "root_hint": "tain- (hold) -> contain, retain, attain",
+        "confusable": [
+          "attain"
+        ],
+        "topic_cluster": "Development"
+      }
+    },
+    {
+      "word": "attribute",
+      "phonetic": "/əˈtrɪbjuːt/",
+      "en_definition": "To attribute a result to a cause means to say it is produced by that cause.",
+      "synonyms": [
+        {
+          "word": "ascribe",
+          "note": "formal: assign cause"
+        },
+        {
+          "word": "credit",
+          "note": "give recognition"
+        },
+        {
+          "word": "connect",
+          "note": "link together"
+        }
+      ],
+      "zh_definition": "把……归因于",
+      "examples": [
+        "Economists attribute the decline in smoking to public health campaigns."
+      ],
+      "clues": {
+        "root_hint": "tribut- (give) -> contribute, distribute, attribute",
+        "confusable": [
+          "distribute"
+        ],
+        "topic_cluster": "Cause"
+      }
+    },
+    {
+      "word": "authentic",
+      "phonetic": "/ɔːˈθentɪk/",
+      "en_definition": "Something authentic is genuine rather than copied or invented.",
+      "synonyms": [
+        {
+          "word": "genuine",
+          "note": "real and sincere"
+        },
+        {
+          "word": "original",
+          "note": "first or not copied"
+        },
+        {
+          "word": "real",
+          "note": "plain word"
+        }
+      ],
+      "zh_definition": "真实的；原作的",
+      "examples": [
+        "The museum aims to preserve authentic examples of local craft."
+      ],
+      "clues": {
+        "root_hint": "authentikos (original) -> authenticate",
+        "confusable": [
+          "authentic"
+        ],
+        "topic_cluster": "Culture"
+      }
+    },
+    {
+      "word": "authority",
+      "phonetic": "/ɔːˈθɒrəti/",
+      "en_definition": "An authority is a person or organization with specialist knowledge or official power.",
+      "synonyms": [
+        {
+          "word": "expert",
+          "note": "knowledgeable person"
+        },
+        {
+          "word": "agency",
+          "note": "official body"
+        },
+        {
+          "word": "command",
+          "note": "control over"
+        }
+      ],
+      "zh_definition": "权威；当局",
+      "examples": [
+        "The authority published new guidelines on food safety."
+      ],
+      "clues": {
+        "root_hint": "auctor (author) -> author, authority, authorize",
+        "confusable": [
+          "authority"
+        ],
+        "topic_cluster": "Policy"
+      }
+    },
+    {
+      "word": "autonomous",
+      "phonetic": "/ɔːˈtɒnəməs/",
+      "en_definition": "An autonomous group or system can govern or operate by itself.",
+      "synonyms": [
+        {
+          "word": "independent",
+          "note": "self-governing"
+        },
+        {
+          "word": "self-governing",
+          "note": "ruling itself"
+        },
+        {
+          "word": "separate",
+          "note": "not controlled by others"
+        }
+      ],
+      "zh_definition": "自治的；自主的",
+      "examples": [
+        "The research centre became an autonomous body in 2010."
+      ],
+      "clues": {
+        "root_hint": "auto- (self) + nom- (law) -> autonomy, autonomous",
+        "confusable": [
+          "autonomous"
+        ],
+        "topic_cluster": "Society"
+      }
+    },
+    {
+      "word": "barrier",
+      "phonetic": "/ˈbæriə/",
+      "en_definition": "A barrier is something that blocks movement, progress, or communication.",
+      "synonyms": [
+        {
+          "word": "obstacle",
+          "note": "thing that blocks"
+        },
+        {
+          "word": "obstruction",
+          "note": "physical or formal block"
+        },
+        {
+          "word": "hindrance",
+          "note": "something that slows"
+        }
+      ],
+      "zh_definition": "障碍；壁垒",
+      "examples": [
+        "Language remains a barrier to international academic cooperation."
+      ],
+      "clues": {
+        "root_hint": "bar- (bar) -> barricade, barrier",
+        "confusable": [
+          "barrier"
+        ],
+        "topic_cluster": "Society"
+      }
+    },
+    {
+      "word": "beneficial",
+      "phonetic": "/ˌbenɪˈfɪʃəl/",
+      "en_definition": "Something beneficial produces a **helpful** or positive effect.",
+      "synonyms": [
+        {
+          "word": "helpful",
+          "note": "plain word"
+        },
+        {
+          "word": "advantageous",
+          "note": "giving an advantage"
+        },
+        {
+          "word": "favourable",
+          "note": "positive"
+        }
+      ],
+      "zh_definition": "有益的；有利的",
+      "examples": [
+        "Regular exercise can be beneficial to mental health."
+      ],
+      "clues": {
+        "root_hint": "bene- (good) -> benefit, benefactor, benevolent",
+        "confusable": [
+          "benefit"
+        ],
+        "topic_cluster": "Health"
+      }
+    },
+    {
+      "word": "bilateral",
+      "phonetic": "/baɪˈlætərəl/",
+      "en_definition": "Bilateral agreement involves **two sides** or groups.",
+      "synonyms": [
+        {
+          "word": "two-sided",
+          "note": "plain phrase"
+        },
+        {
+          "word": "mutual",
+          "note": "shared by both"
+        },
+        {
+          "word": "reciprocal",
+          "note": "given in return"
+        }
+      ],
+      "zh_definition": "双边的；双方的",
+      "examples": [
+        "The two nations signed a bilateral trade agreement."
+      ],
+      "clues": {
+        "root_hint": "bi- (two) + later- (side) -> lateral, unilateral",
+        "confusable": [
+          "literally"
+        ],
+        "topic_cluster": "Policy"
+      }
+    },
+    {
+      "word": "brittle",
+      "phonetic": "/ˈbrɪtl/",
+      "en_definition": "Something brittle breaks easily when pressed or bent.",
+      "synonyms": [
+        {
+          "word": "fragile",
+          "note": "easy to damage"
+        },
+        {
+          "word": "breakable",
+          "note": "likely to crack"
+        },
+        {
+          "word": "crisp",
+          "note": "dry and brittle"
+        }
+      ],
+      "zh_definition": "脆的；易碎的",
+      "examples": [
+        "Old bones become brittle and more likely to fracture."
+      ],
+      "clues": {
+        "root_hint": "brittle (break) -> brittleness",
+        "confusable": [
+          "little"
+        ],
+        "topic_cluster": "Health"
+      }
+    },
+    {
+      "word": "bulk",
+      "phonetic": "/bʌlk/",
+      "en_definition": "The bulk of something is its largest part or main mass.",
+      "synonyms": [
+        {
+          "word": "majority",
+          "note": "larger number"
+        },
+        {
+          "word": "mass",
+          "note": "large amount"
+        },
+        {
+          "word": "volume",
+          "note": "total quantity"
+        }
+      ],
+      "zh_definition": "大部分；体积",
+      "examples": [
+        "The bulk of government spending still goes to fossil fuel subsidies."
+      ],
+      "clues": {
+        "root_hint": "bulk (heap) -> bulky, bulk",
+        "confusable": [
+          "bulb"
+        ],
+        "topic_cluster": "Economy"
+      }
+    },
+    {
+      "word": "capable",
+      "phonetic": "/ˈkeɪpəbəl/",
+      "en_definition": "If someone is capable of doing something, they have the ability or skill to do it.",
+      "synonyms": [
+        {
+          "word": "able",
+          "note": "plain word"
+        },
+        {
+          "word": "competent",
+          "note": "skilled enough"
+        },
+        {
+          "word": "qualified",
+          "note": "officially suitable"
+        }
+      ],
+      "zh_definition": "有能力的；能胜任的",
+      "examples": [
+        "The model is capable of predicting short-term weather changes."
+      ],
+      "clues": {
+        "root_hint": "cap- (take) -> capacity, capture, capable",
+        "confusable": [
+          "capacity"
+        ],
+        "topic_cluster": "Ability"
+      }
+    },
+    {
+      "word": "capacity",
+      "phonetic": "/kəˈpæsəti/",
+      "en_definition": "Capacity is the amount that something can hold, or the ability to do something.",
+      "synonyms": [
+        {
+          "word": "ability",
+          "note": "power to act"
+        },
+        {
+          "word": "volume",
+          "note": "amount held"
+        },
+        {
+          "word": "capability",
+          "note": "potential"
+        }
+      ],
+      "zh_definition": "容量；能力",
+      "examples": [
+        "The port lacks the capacity to handle larger container ships."
+      ],
+      "clues": {
+        "root_hint": "cap- (hold) -> capable, capacity, capture",
+        "confusable": [
+          "capable"
+        ],
+        "topic_cluster": "Infrastructure"
+      }
+    },
+    {
+      "word": "cautious",
+      "phonetic": "/ˈkɔːʃəs/",
+      "en_definition": "Cautious people avoid risks and act carefully before making decisions.",
+      "synonyms": [
+        {
+          "word": "careful",
+          "note": "plain word"
+        },
+        {
+          "word": "wary",
+          "note": "cautious about danger"
+        },
+        {
+          "word": "prudent",
+          "note": "sensible and cautious"
+        }
+      ],
+      "zh_definition": "谨慎的；小心的",
+      "examples": [
+        "Investors remain cautious about an uncertain economic recovery."
+      ],
+      "clues": {
+        "root_hint": "caut- (take care) -> caution, precaution",
+        "confusable": [
+          "cautious"
+        ],
+        "topic_cluster": "Economy"
+      }
+    },
+    {
+      "word": "coherent",
+      "phonetic": "/kəʊˈhɪərənt/",
+      "en_definition": "A coherent argument or plan is logically connected and easy to follow.",
+      "synonyms": [
+        {
+          "word": "consistent",
+          "note": "logically steady"
+        },
+        {
+          "word": "connected",
+          "note": "joined clearly"
+        },
+        {
+          "word": "ordered",
+          "note": "well organized"
+        }
+      ],
+      "zh_definition": "连贯的；条理清楚的",
+      "examples": [
+        "The essay lacks a coherent link between evidence and conclusion."
+      ],
+      "clues": {
+        "root_hint": "co- (together) + haer- (stick) -> adhere, coherent",
+        "confusable": [
+          "inherent"
+        ],
+        "topic_cluster": "Writing"
+      }
+    },
+    {
+      "word": "collaborate",
+      "phonetic": "/kəˈlæbəreɪt/",
+      "en_definition": "To collaborate means to work together with others on a shared task.",
+      "synonyms": [
+        {
+          "word": "cooperate",
+          "note": "work together"
+        },
+        {
+          "word": "team up",
+          "note": "informal phrase"
+        },
+        {
+          "word": "partner",
+          "note": "join as partners"
+        }
+      ],
+      "zh_definition": "合作；协作",
+      "examples": [
+        "Universities collaborate with local firms to develop clean technology."
+      ],
+      "clues": {
+        "root_hint": "labor- (work) -> labour, laboratory, collaborate",
+        "confusable": [
+          "elaborate"
+        ],
+        "topic_cluster": "Research"
+      }
+    },
+    {
+      "word": "commence",
+      "phonetic": "/kəˈmens/",
+      "en_definition": "To commence means to begin or start, especially in a formal context.",
+      "synonyms": [
+        {
+          "word": "begin",
+          "note": "plain word"
+        },
+        {
+          "word": "start",
+          "note": "plain word"
+        },
+        {
+          "word": "initiate",
+          "note": "formal: cause to begin"
+        }
+      ],
+      "zh_definition": "开始；着手",
+      "examples": [
+        "The trial will commence after ethical approval is granted."
+      ],
+      "clues": {
+        "root_hint": "comm- (together) -> commence, commencement",
+        "confusable": [
+          "comment"
+        ],
+        "topic_cluster": "Process"
+      }
+    },
+    {
+      "word": "commodity",
+      "phonetic": "/kəˈmɒdəti/",
+      "en_definition": "A commodity is something that is bought and sold, often a raw material or basic product.",
+      "synonyms": [
+        {
+          "word": "product",
+          "note": "something made or sold"
+        },
+        {
+          "word": "good",
+          "note": "marketed item"
+        },
+        {
+          "word": "material",
+          "note": "basic supply"
+        }
+      ],
+      "zh_definition": "商品；日用品",
+      "examples": [
+        "Prices for agricultural commodities rose after the drought."
+      ],
+      "clues": {
+        "root_hint": "commodus (suitable) -> commodity, accommodate",
+        "confusable": [
+          "community"
+        ],
+        "topic_cluster": "Economy"
+      }
+    },
+    {
+      "word": "compatible",
+      "phonetic": "/kəmˈpætəbəl/",
+      "en_definition": "If two systems or ideas are compatible, they can exist or work together without conflict.",
+      "synonyms": [
+        {
+          "word": "consistent",
+          "note": "able to agree"
+        },
+        {
+          "word": "harmonious",
+          "note": "working together well"
+        },
+        {
+          "word": "matching",
+          "note": "fit together"
+        }
+      ],
+      "zh_definition": "兼容的；相容的",
+      "examples": [
+        "The new software is compatible with older operating systems."
+      ],
+      "clues": {
+        "root_hint": "pati- (suffer) -> patient, compatible, impatience",
+        "confusable": [
+          "comparable"
+        ],
+        "topic_cluster": "Technology"
+      }
+    },
+    {
+      "word": "compensate",
+      "phonetic": "/ˈkɒmpenseɪt/",
+      "en_definition": "To compensate someone means to pay them for loss or harm, or to balance a disadvantage.",
+      "synonyms": [
+        {
+          "word": "compensate",
+          "note": "make up for"
+        },
+        {
+          "word": "offset",
+          "note": "balance an effect"
+        },
+        {
+          "word": "reward",
+          "note": "give something in return"
+        }
+      ],
+      "zh_definition": "补偿；弥补",
+      "examples": [
+        "Higher wages may compensate for the difficult working conditions."
+      ],
+      "clues": {
+        "root_hint": "pens- (weigh) -> pension, compensate, expense",
+        "confusable": [
+          "compete"
+        ],
+        "topic_cluster": "Economy"
+      }
+    },
+    {
+      "word": "competent",
+      "phonetic": "/ˈkɒmpɪtənt/",
+      "en_definition": "Someone competent has the skill or knowledge needed to do a task well.",
+      "synonyms": [
+        {
+          "word": "capable",
+          "note": "able to do"
+        },
+        {
+          "word": "qualified",
+          "note": "officially suitable"
+        },
+        {
+          "word": "skilled",
+          "note": "having ability"
+        }
+      ],
+      "zh_definition": "胜任的；有能力的",
+      "examples": [
+        "The competent team finished the audit ahead of schedule."
+      ],
+      "clues": {
+        "root_hint": "pet- (seek) -> compete, competent, appetite",
+        "confusable": [
+          "competition"
+        ],
+        "topic_cluster": "Work"
+      }
+    },
+    {
+      "word": "complement",
+      "phonetic": "/ˈkɒmplɪmənt/",
+      "en_definition": "To complement something means to complete or improve it by supplying what it lacks.",
+      "synonyms": [
+        {
+          "word": "supplement",
+          "note": "add to"
+        },
+        {
+          "word": "enhance",
+          "note": "improve"
+        },
+        {
+          "word": "balance",
+          "note": "make complete"
+        }
+      ],
+      "zh_definition": "补充；使完善",
+      "examples": [
+        "Qualitative interviews complement numerical survey results."
+      ],
+      "clues": {
+        "root_hint": "plere (fill) -> complete, complement, supplement",
+        "confusable": [
+          "compliment"
+        ],
+        "topic_cluster": "Research"
+      }
+    },
+    {
+      "word": "complex",
+      "phonetic": "/ˈkɒmpleks/",
+      "en_definition": "A complex system or problem has many connected parts and is not easy to understand.",
+      "synonyms": [
+        {
+          "word": "complicated",
+          "note": "many parts"
+        },
+        {
+          "word": "intricate",
+          "note": "detailed and connected"
+        },
+        {
+          "word": "elaborate",
+          "note": "carefully detailed"
+        }
+      ],
+      "zh_definition": "复杂的；合成的",
+      "examples": [
+        "Climate is a complex system affected by land, sea and atmosphere."
+      ],
+      "clues": {
+        "root_hint": "plex- (plait) -> complex, perplex, complex",
+        "confusable": [
+          "context"
+        ],
+        "topic_cluster": "Environment"
+      }
+    },
+    {
+      "word": "component",
+      "phonetic": "/kəmˈpəʊnənt/",
+      "en_definition": "A component is one part of a larger machine, system, or argument.",
+      "synonyms": [
+        {
+          "word": "part",
+          "note": "plain word"
+        },
+        {
+          "word": "element",
+          "note": "basic part"
+        },
+        {
+          "word": "ingredient",
+          "note": "component of mixture"
+        }
+      ],
+      "zh_definition": "组成部分；部件",
+      "examples": [
+        "Memory is a key component of the learning process."
+      ],
+      "clues": {
+        "root_hint": "pon- (put) -> compose, opponent, component",
+        "confusable": [
+          "compose"
+        ],
+        "topic_cluster": "System"
+      }
+    },
+    {
+      "word": "comprehensive",
+      "phonetic": "/ˌkɒmprɪˈhensɪv/",
+      "en_definition": "Something comprehensive covers all or nearly all important parts of a subject.",
+      "synonyms": [
+        {
+          "word": "thorough",
+          "note": "complete in detail"
+        },
+        {
+          "word": "complete",
+          "note": "full"
+        },
+        {
+          "word": "broad",
+          "note": "wide in scope"
+        }
+      ],
+      "zh_definition": "全面的；综合的",
+      "examples": [
+        "The report provides a comprehensive review of urban water use."
+      ],
+      "clues": {
+        "root_hint": "prehend- (grasp) -> comprehend, comprehensive, prison",
+        "confusable": [
+          "comprise"
+        ],
+        "topic_cluster": "Research"
+      }
+    },
+    {
+      "word": "compulsory",
+      "phonetic": "/kəmˈpʌlsəri/",
+      "en_definition": "Compulsory activities must be done because of a rule or authority.",
+      "synonyms": [
+        {
+          "word": "mandatory",
+          "note": "required by rule"
+        },
+        {
+          "word": "required",
+          "note": "plain word"
+        },
+        {
+          "word": "obligatory",
+          "note": "formal: must be done"
+        }
+      ],
+      "zh_definition": "强制的；必修的",
+      "examples": [
+        "The course includes a compulsory research project."
+      ],
+      "clues": {
+        "root_hint": "pell- (drive) -> compel, expel, compulsory",
+        "confusable": [
+          "compulsive"
+        ],
+        "topic_cluster": "Education"
+      }
+    },
+    {
+      "word": "conceive",
+      "phonetic": "/kənˈsiːv/",
+      "en_definition": "To conceive an idea means to form it in the mind, or to imagine it.",
+      "synonyms": [
+        {
+          "word": "imagine",
+          "note": "form a mental picture"
+        },
+        {
+          "word": "devise",
+          "note": "plan in mind"
+        },
+        {
+          "word": "formulate",
+          "note": "express clearly"
+        }
+      ],
+      "zh_definition": "构想；设想",
+      "examples": [
+        "The scheme was conceived as a way to reduce household waste."
+      ],
+      "clues": {
+        "root_hint": "cap- (take) -> conceive, perceive, receive",
+        "confusable": [
+          "conceive"
+        ],
+        "topic_cluster": "Ideas"
+      }
+    },
+    {
+      "word": "concentrate",
+      "phonetic": "/ˈkɒnsəntreɪt/",
+      "en_definition": "To concentrate means to focus attention, or to gather things into one place.",
+      "synonyms": [
+        {
+          "word": "focus",
+          "note": "plain word"
+        },
+        {
+          "word": "centralise",
+          "note": "bring into one centre"
+        },
+        {
+          "word": "gather",
+          "note": "collect"
+        }
+      ],
+      "zh_definition": "集中；专心",
+      "examples": [
+        "Urban areas concentrate most jobs and public services."
+      ],
+      "clues": {
+        "root_hint": "centrum (centre) -> central, concentrate, eccentric",
+        "confusable": [
+          "concentric"
+        ],
+        "topic_cluster": "Society"
+      }
+    },
+    {
+      "word": "condense",
+      "phonetic": "/kənˈdens/",
+      "en_definition": "To condense information means to make it shorter while keeping the main meaning.",
+      "synonyms": [
+        {
+          "word": "summarise",
+          "note": "give main points"
+        },
+        {
+          "word": "compress",
+          "note": "make shorter"
+        },
+        {
+          "word": "abbreviate",
+          "note": "shorten"
+        }
+      ],
+      "zh_definition": "压缩；凝结",
+      "examples": [
+        "Each chapter condenses decades of research into five pages."
+      ],
+      "clues": {
+        "root_hint": "dens- (thick) -> dense, density, condense",
+        "confusable": [
+          "condense"
+        ],
+        "topic_cluster": "Writing"
+      }
+    },
+    {
+      "word": "conducive",
+      "phonetic": "/kənˈdjuːsɪv/",
+      "en_definition": "Something conducive to a result helps or makes it likely to happen.",
+      "synonyms": [
+        {
+          "word": "favourable",
+          "note": "helpful"
+        },
+        {
+          "word": "helpful",
+          "note": "plain word"
+        },
+        {
+          "word": "supportive",
+          "note": "encouraging"
+        }
+      ],
+      "zh_definition": "有助于……的",
+      "examples": [
+        "Quiet rooms are conducive to focused study."
+      ],
+      "clues": {
+        "root_hint": "duc- (lead) -> produce, reduce, conducive",
+        "confusable": [
+          "conduct"
+        ],
+        "topic_cluster": "Environment"
+      }
+    },
+    {
+      "word": "conference",
+      "phonetic": "/ˈkɒnfərəns/",
+      "en_definition": "A conference is a formal meeting where people discuss a shared subject.",
+      "synonyms": [
+        {
+          "word": "meeting",
+          "note": "plain word"
+        },
+        {
+          "word": "symposium",
+          "note": "academic conference"
+        },
+        {
+          "word": "workshop",
+          "note": "practical meeting"
+        }
+      ],
+      "zh_definition": "会议；研讨会",
+      "examples": [
+        "Researchers presented their findings at an international conference."
+      ],
+      "clues": {
+        "root_hint": "fer- (carry) -> confer, conference, transfer",
+        "confusable": [
+          "reference"
+        ],
+        "topic_cluster": "Academia"
+      }
+    },
+    {
+      "word": "confine",
+      "phonetic": "/kənˈfaɪn/",
+      "en_definition": "To confine something means to limit it within a boundary or area.",
+      "synonyms": [
+        {
+          "word": "restrict",
+          "note": "keep within limits"
+        },
+        {
+          "word": "limit",
+          "note": "plain word"
+        },
+        {
+          "word": "restrain",
+          "note": "hold back"
+        }
+      ],
+      "zh_definition": "限制；禁闭",
+      "examples": [
+        "The damage was confined to a small part of the building."
+      ],
+      "clues": {
+        "root_hint": "fin- (end, boundary) -> finish, define, confine",
+        "confusable": [
+          "confirm"
+        ],
+        "topic_cluster": "Limits"
+      }
+    },
+    {
+      "word": "conform",
+      "phonetic": "/kənˈfɔːm/",
+      "en_definition": "To conform to rules or standards means to follow them.",
+      "synonyms": [
+        {
+          "word": "comply",
+          "note": "obey rules"
+        },
+        {
+          "word": "adapt",
+          "note": "fit a standard"
+        },
+        {
+          "word": "agree",
+          "note": "be consistent"
+        }
+      ],
+      "zh_definition": "遵守；符合",
+      "examples": [
+        "New products must conform to local safety standards."
+      ],
+      "clues": {
+        "root_hint": "form- (shape) -> form, reform, conform",
+        "confusable": [
+          "confirm"
+        ],
+        "topic_cluster": "Rules"
+      }
+    },
+    {
+      "word": "confront",
+      "phonetic": "/kənˈfrʌnt/",
+      "en_definition": "To confront a problem means to deal with it directly, rather than avoid it.",
+      "synonyms": [
+        {
+          "word": "face",
+          "note": "deal with directly"
+        },
+        {
+          "word": "address",
+          "note": "tackle a problem"
+        },
+        {
+          "word": "encounter",
+          "note": "meet face to face"
+        }
+      ],
+      "zh_definition": "面对；对抗",
+      "examples": [
+        "Communities must confront the effects of rising sea levels."
+      ],
+      "clues": {
+        "root_hint": "frons (front) -> front, confront, frontier",
+        "confusable": [
+          "confuse"
+        ],
+        "topic_cluster": "Challenge"
+      }
+    },
+    {
+      "word": "consecutive",
+      "phonetic": "/kənˈsekjətɪv/",
+      "en_definition": "Consecutive events follow one after another without interruption.",
+      "synonyms": [
+        {
+          "word": "successive",
+          "note": "following in order"
+        },
+        {
+          "word": "continuous",
+          "note": "unbroken"
+        },
+        {
+          "word": "sequential",
+          "note": "in sequence"
+        }
+      ],
+      "zh_definition": "连续的；连贯的",
+      "examples": [
+        "The city recorded three consecutive years of falling emissions."
+      ],
+      "clues": {
+        "root_hint": "sequ- (follow) -> sequence, consequence, consecutive",
+        "confusable": [
+          "consequent"
+        ],
+        "topic_cluster": "Time"
+      }
+    },
+    {
+      "word": "consensus",
+      "phonetic": "/kənˈsensəs/",
+      "en_definition": "Consensus is general agreement among a group of people.",
+      "synonyms": [
+        {
+          "word": "agreement",
+          "note": "plain word"
+        },
+        {
+          "word": "unanimity",
+          "note": "full agreement"
+        },
+        {
+          "word": "accord",
+          "note": "formal agreement"
+        }
+      ],
+      "zh_definition": "共识；一致意见",
+      "examples": [
+        "Scientists have reached a broad consensus on human-caused warming."
+      ],
+      "clues": {
+        "root_hint": "sens- (feel) -> sense, consent, consensus",
+        "confusable": [
+          "consent"
+        ],
+        "topic_cluster": "Science"
+      }
+    },
+    {
+      "word": "consequence",
+      "phonetic": "/ˈkɒnsɪkwəns/",
+      "en_definition": "A consequence is a result or effect of an action or condition.",
+      "synonyms": [
+        {
+          "word": "result",
+          "note": "plain word"
+        },
+        {
+          "word": "effect",
+          "note": "what follows"
+        },
+        {
+          "word": "outcome",
+          "note": "final result"
+        }
+      ],
+      "zh_definition": "结果；后果",
+      "examples": [
+        "Air pollution can have serious consequences for public health."
+      ],
+      "clues": {
+        "root_hint": "sequ- (follow) -> sequence, consequent, consequence",
+        "confusable": [
+          "consecutive"
+        ],
+        "topic_cluster": "Cause"
+      }
+    },
+    {
+      "word": "conservation",
+      "phonetic": "/ˌkɒnsəˈveɪʃən/",
+      "en_definition": "Conservation is the protection and careful use of natural resources.",
+      "synonyms": [
+        {
+          "word": "preservation",
+          "note": "keeping safe"
+        },
+        {
+          "word": "protection",
+          "note": "keeping from harm"
+        },
+        {
+          "word": "saving",
+          "note": "plain word"
+        }
+      ],
+      "zh_definition": "保护；保存",
+      "examples": [
+        "Forest conservation helps protect biodiversity and store carbon."
+      ],
+      "clues": {
+        "root_hint": "serv- (keep) -> preserve, conserve, conservation",
+        "confusable": [
+          "conversation"
+        ],
+        "topic_cluster": "Environment"
+      }
+    },
+    {
+      "word": "considerable",
+      "phonetic": "/kənˈsɪdərəbəl/",
+      "en_definition": "Considerable means large enough to be noticed or important.",
+      "synonyms": [
+        {
+          "word": "substantial",
+          "note": "large in amount"
+        },
+        {
+          "word": "significant",
+          "note": "important"
+        },
+        {
+          "word": "sizable",
+          "note": "fairly large"
+        }
+      ],
+      "zh_definition": "相当大的；重要的",
+      "examples": [
+        "The policy required considerable public investment."
+      ],
+      "clues": {
+        "root_hint": "consider- (observe) -> consider, consideration",
+        "confusable": [
+          "considerate"
+        ],
+        "topic_cluster": "Scale"
+      }
+    },
+    {
+      "word": "consistent",
+      "phonetic": "/kənˈsɪstənt/",
+      "en_definition": "Consistent results or arguments stay the same and do not contradict themselves.",
+      "synonyms": [
+        {
+          "word": "steady",
+          "note": "unchanging"
+        },
+        {
+          "word": "constant",
+          "note": "regular"
+        },
+        {
+          "word": "coherent",
+          "note": "logically linked"
+        }
+      ],
+      "zh_definition": "一致的；始终如一的",
+      "examples": [
+        "The survey results are consistent with earlier laboratory findings."
+      ],
+      "clues": {
+        "root_hint": "sist- (stand) -> assist, consist, consistent",
+        "confusable": [
+          "constant"
+        ],
+        "topic_cluster": "Research"
+      }
+    },
+    {
+      "word": "constrain",
+      "phonetic": "/kənˈstreɪn/",
+      "en_definition": "To constrain something means to limit or restrict its freedom or growth.",
+      "synonyms": [
+        {
+          "word": "restrict",
+          "note": "keep within limits"
+        },
+        {
+          "word": "restrain",
+          "note": "hold back"
+        },
+        {
+          "word": "limit",
+          "note": "plain word"
+        }
+      ],
+      "zh_definition": "限制；约束",
+      "examples": [
+        "Poor infrastructure constrains economic growth in remote regions."
+      ],
+      "clues": {
+        "root_hint": "string- (draw tight) -> strain, restrain, constrain",
+        "confusable": [
+          "construct"
+        ],
+        "topic_cluster": "Limits"
+      }
+    },
+    {
+      "word": "contemporary",
+      "phonetic": "/kənˈtempərəri/",
+      "en_definition": "Contemporary things belong to the present time, or people belong to the same period.",
+      "synonyms": [
+        {
+          "word": "modern",
+          "note": "present time"
+        },
+        {
+          "word": "present-day",
+          "note": "current"
+        },
+        {
+          "word": "current",
+          "note": "belonging to now"
+        }
+      ],
+      "zh_definition": "当代的；同时代的",
+      "examples": [
+        "The exhibition connects contemporary art with local history."
+      ],
+      "clues": {
+        "root_hint": "tempor- (time) -> tempo, temporary, contemporary",
+        "confusable": [
+          "temporary"
+        ],
+        "topic_cluster": "Culture"
+      }
+    },
+    {
+      "word": "contend",
+      "phonetic": "/kənˈtend/",
+      "en_definition": "To contend that something is true means to argue it, or to struggle against a difficulty.",
+      "synonyms": [
+        {
+          "word": "argue",
+          "note": "give reasons"
+        },
+        {
+          "word": "assert",
+          "note": "state firmly"
+        },
+        {
+          "word": "struggle",
+          "note": "fight against"
+        }
+      ],
+      "zh_definition": "主张；竞争",
+      "examples": [
+        "The author contends that urban planning shapes social inequality."
+      ],
+      "clues": {
+        "root_hint": "tend- (stretch) -> tend, extend, contend",
+        "confusable": [
+          "contain"
+        ],
+        "topic_cluster": "Argument"
+      }
+    },
+    {
+      "word": "context",
+      "phonetic": "/ˈkɒntekst/",
+      "en_definition": "Context is the background circumstances that help explain an event or statement.",
+      "synonyms": [
+        {
+          "word": "background",
+          "note": "surrounding conditions"
+        },
+        {
+          "word": "setting",
+          "note": "situation"
+        },
+        {
+          "word": "circumstance",
+          "note": "relevant condition"
+        }
+      ],
+      "zh_definition": "背景；语境",
+      "examples": [
+        "A word’s meaning often depends on its context."
+      ],
+      "clues": {
+        "root_hint": "text- (weave) -> texture, context, textile",
+        "confusable": [
+          "complex"
+        ],
+        "topic_cluster": "Language"
+      }
+    },
+    {
+      "word": "contradict",
+      "phonetic": "/ˌkɒntrəˈdɪkt/",
+      "en_definition": "To contradict a statement means to say it is opposite to what it claims.",
+      "synonyms": [
+        {
+          "word": "oppose",
+          "note": "be against"
+        },
+        {
+          "word": "conflict",
+          "note": "disagree"
+        },
+        {
+          "word": "disprove",
+          "note": "show false"
+        }
+      ],
+      "zh_definition": "反驳；与……矛盾",
+      "examples": [
+        "New evidence contradicts the earlier claim that the species was extinct."
+      ],
+      "clues": {
+        "root_hint": "dict- (say) -> dictate, predict, contradict",
+        "confusable": [
+          "contradict"
+        ],
+        "topic_cluster": "Argument"
+      }
+    },
+    {
+      "word": "controversy",
+      "phonetic": "/ˈkɒntrəvɜːsi/",
+      "en_definition": "Controversy is public disagreement or argument about an issue.",
+      "synonyms": [
+        {
+          "word": "dispute",
+          "note": "heated disagreement"
+        },
+        {
+          "word": "debate",
+          "note": "formal discussion"
+        },
+        {
+          "word": "argument",
+          "note": "exchange of reasons"
+        }
+      ],
+      "zh_definition": "争议；争论",
+      "examples": [
+        "The policy has caused controversy among local residents."
+      ],
+      "clues": {
+        "root_hint": "contra- (against) + vert- (turn) -> controversy, convert",
+        "confusable": [
+          "converse"
+        ],
+        "topic_cluster": "Society"
+      }
+    },
+    {
+      "word": "conventional",
+      "phonetic": "/kənˈvenʃənəl/",
+      "en_definition": "Conventional methods follow usual customs or accepted standards.",
+      "synonyms": [
+        {
+          "word": "traditional",
+          "note": "long established"
+        },
+        {
+          "word": "standard",
+          "note": "usual type"
+        },
+        {
+          "word": "orthodox",
+          "note": "accepted belief"
+        }
+      ],
+      "zh_definition": "传统的；常规的",
+      "examples": [
+        "Conventional farming often relies heavily on chemical fertilisers."
+      ],
+      "clues": {
+        "root_hint": "ven- (come) -> convene, convention, conventional",
+        "confusable": [
+          "conversation"
+        ],
+        "topic_cluster": "Society"
+      }
+    },
+    {
+      "word": "convey",
+      "phonetic": "/kənˈveɪ/",
+      "en_definition": "To convey information or feeling means to communicate it to others.",
+      "synonyms": [
+        {
+          "word": "communicate",
+          "note": "pass on meaning"
+        },
+        {
+          "word": "express",
+          "note": "show feeling"
+        },
+        {
+          "word": "transmit",
+          "note": "pass along"
+        }
+      ],
+      "zh_definition": "传达；运输",
+      "examples": [
+        "Graphs convey trends more clearly than long paragraphs."
+      ],
+      "clues": {
+        "root_hint": "vey- (way) -> convoy, convey, way",
+        "confusable": [
+          "convince"
+        ],
+        "topic_cluster": "Communication"
+      }
+    },
+    {
+      "word": "coordinate",
+      "phonetic": "/kəʊˈɔːdɪneɪt/",
+      "en_definition": "To coordinate activities means to organize them so they work together effectively.",
+      "synonyms": [
+        {
+          "word": "organise",
+          "note": "arrange"
+        },
+        {
+          "word": "align",
+          "note": "bring into agreement"
+        },
+        {
+          "word": "harmonise",
+          "note": "make consistent"
+        }
+      ],
+      "zh_definition": "协调；配合",
+      "examples": [
+        "The agency coordinates support for flood-affected areas."
+      ],
+      "clues": {
+        "root_hint": "ordin- (order) -> order, ordinary, coordinate",
+        "confusable": [
+          "corporate"
+        ],
+        "topic_cluster": "Organization"
+      }
+    },
+    {
+      "word": "core",
+      "phonetic": "/kɔː/",
+      "en_definition": "The core of something is its most central or essential part.",
+      "synonyms": [
+        {
+          "word": "central",
+          "note": "middle part"
+        },
+        {
+          "word": "essential",
+          "note": "necessary"
+        },
+        {
+          "word": "heart",
+          "note": "most important part"
+        }
+      ],
+      "zh_definition": "核心；要点",
+      "examples": [
+        "Memory formation lies at the core of language learning."
+      ],
+      "clues": {
+        "root_hint": "cor- (heart) -> cordial, core",
+        "confusable": [
+          "corn"
+        ],
+        "topic_cluster": "Essence"
+      }
+    },
+    {
+      "word": "correlate",
+      "phonetic": "/ˈkɒrəleɪt/",
+      "en_definition": "If two variables correlate, they are linked so that one changes as the other changes.",
+      "synonyms": [
+        {
+          "word": "associate",
+          "note": "connect in thought"
+        },
+        {
+          "word": "relate",
+          "note": "have relation"
+        },
+        {
+          "word": "link",
+          "note": "join together"
+        }
+      ],
+      "zh_definition": "相关；关联",
+      "examples": [
+        "Researchers found that exercise correlates with better sleep quality."
+      ],
+      "clues": {
+        "root_hint": "re- (back) + latus (carry) -> relate, correlate",
+        "confusable": [
+          "correspond"
+        ],
+        "topic_cluster": "Research"
+      }
+    },
+    {
+      "word": "crucial",
+      "phonetic": "/ˈkruːʃəl/",
+      "en_definition": "Something crucial is extremely important because it affects results strongly.",
+      "synonyms": [
+        {
+          "word": "vital",
+          "note": "very necessary"
+        },
+        {
+          "word": "essential",
+          "note": "needed"
+        },
+        {
+          "word": "critical",
+          "note": "decisive"
+        }
+      ],
+      "zh_definition": "至关重要的",
+      "examples": [
+        "Clean water is crucial for both agriculture and public health."
+      ],
+      "clues": {
+        "root_hint": "crux (cross) -> crucial, crucifix",
+        "confusable": [
+          "crude"
+        ],
+        "topic_cluster": "Importance"
+      }
+    },
+    {
+      "word": "culture",
+      "phonetic": "/ˈkʌltʃə/",
+      "en_definition": "Culture is the shared beliefs, art, customs and social life of a group.",
+      "synonyms": [
+        {
+          "word": "civilisation",
+          "note": "broad developed society"
+        },
+        {
+          "word": "tradition",
+          "note": "customs passed down"
+        },
+        {
+          "word": "heritage",
+          "note": "inherited cultural goods"
+        }
+      ],
+      "zh_definition": "文化；修养",
+      "examples": [
+        "The study compares working culture in two industrial regions."
+      ],
+      "clues": {
+        "root_hint": "cultura (tilling) -> cultivate, agriculture, culture",
+        "confusable": [
+          "cultivate"
+        ],
+        "topic_cluster": "Society"
+      }
+    },
+    {
+      "word": "deduce",
+      "phonetic": "/dɪˈdjuːs/",
+      "en_definition": "To deduce a conclusion means to reach it by logical reasoning from facts.",
+      "synonyms": [
+        {
+          "word": "infer",
+          "note": "draw from evidence"
+        },
+        {
+          "word": "reason",
+          "note": "think logically"
+        },
+        {
+          "word": "conclude",
+          "note": "reach final judgment"
+        }
+      ],
+      "zh_definition": "推断；演绎",
+      "examples": [
+        "From the footprints, researchers deduced that an animal had crossed the snow."
+      ],
+      "clues": {
+        "root_hint": "duc- (lead) -> reduce, produce, deduce",
+        "confusable": [
+          "defend"
+        ],
+        "topic_cluster": "Logic"
+      }
+    },
+    {
+      "word": "defect",
+      "phonetic": "/ˈdiːfekt/",
+      "en_definition": "A defect is a fault or weakness that prevents something from working properly.",
+      "synonyms": [
+        {
+          "word": "flaw",
+          "note": "hidden fault"
+        },
+        {
+          "word": "fault",
+          "note": "something wrong"
+        },
+        {
+          "word": "weakness",
+          "note": "lack of strength"
+        }
+      ],
+      "zh_definition": "缺陷；缺点",
+      "examples": [
+        "The report exposed defects in the bridge’s design."
+      ],
+      "clues": {
+        "root_hint": "fect- (do) -> effect, infect, defect",
+        "confusable": [
+          "defence"
+        ],
+        "topic_cluster": "Quality"
+      }
+    },
+    {
+      "word": "deficit",
+      "phonetic": "/ˈdefəsɪt/",
+      "en_definition": "A deficit is the amount by which something is less than what is needed.",
+      "synonyms": [
+        {
+          "word": "shortfall",
+          "note": "amount missing"
+        },
+        {
+          "word": "gap",
+          "note": "difference"
+        },
+        {
+          "word": "shortage",
+          "note": "lack of supply"
+        }
+      ],
+      "zh_definition": "赤字；不足",
+      "examples": [
+        "The country faces a trade deficit in advanced technology."
+      ],
+      "clues": {
+        "root_hint": "de- (down) + facere (do) -> deficit, deficient",
+        "confusable": [
+          "definite"
+        ],
+        "topic_cluster": "Economy"
+      }
+    },
+    {
+      "word": "delegate",
+      "phonetic": "/ˈdelɪɡeɪt/",
+      "en_definition": "To delegate tasks means to give other people responsibility for them.",
+      "synonyms": [
+        {
+          "word": "assign",
+          "note": "give a task"
+        },
+        {
+          "word": "entrust",
+          "note": "give trust"
+        },
+        {
+          "word": "transfer",
+          "note": "pass responsibility"
+        }
+      ],
+      "zh_definition": "委派；授权",
+      "examples": [
+        "Managers delegate routine decisions to local teams."
+      ],
+      "clues": {
+        "root_hint": "leg- (send) -> legate, delegate, legal",
+        "confusable": [
+          "delicate"
+        ],
+        "topic_cluster": "Management"
+      }
+    },
+    {
+      "word": "deliberate",
+      "phonetic": "/dɪˈlɪbərət/",
+      "en_definition": "A deliberate action is planned and intentional rather than accidental.",
+      "synonyms": [
+        {
+          "word": "intentional",
+          "note": "done on purpose"
+        },
+        {
+          "word": "planned",
+          "note": "thought out beforehand"
+        },
+        {
+          "word": "conscious",
+          "note": "aware"
+        }
+      ],
+      "zh_definition": "故意的；深思熟虑的",
+      "examples": [
+        "The survey used a deliberate sample of older residents."
+      ],
+      "clues": {
+        "root_hint": "liber- (weigh) -> liberate, deliberate, equilibrium",
+        "confusable": [
+          "delicate"
+        ],
+        "topic_cluster": "Planning"
+      }
+    },
+    {
+      "word": "demonstrate",
+      "phonetic": "/ˈdemənstreɪt/",
+      "en_definition": "To demonstrate means to show clearly by evidence, example, or practical action.",
+      "synonyms": [
+        {
+          "word": "show",
+          "note": "plain word"
+        },
+        {
+          "word": "illustrate",
+          "note": "make clear with example"
+        },
+        {
+          "word": "prove",
+          "note": "establish truth"
+        }
+      ],
+      "zh_definition": "证明；演示",
+      "examples": [
+        "The study demonstrates how social media changes teenage habits."
+      ],
+      "clues": {
+        "root_hint": "monstr- (show) -> monster, demonstrate, remonstrate",
+        "confusable": [
+          "demonstrate"
+        ],
+        "topic_cluster": "Research"
+      }
+    },
+    {
+      "word": "denote",
+      "phonetic": "/dɪˈnəʊt/",
+      "en_definition": "To denote something means to mark or indicate it as a sign.",
+      "synonyms": [
+        {
+          "word": "indicate",
+          "note": "show"
+        },
+        {
+          "word": "signify",
+          "note": "be a sign of"
+        },
+        {
+          "word": "represent",
+          "note": "stand for"
+        }
+      ],
+      "zh_definition": "表示；意味着",
+      "examples": [
+        "A rising line on the graph denotes an increase in demand."
+      ],
+      "clues": {
+        "root_hint": "not- (mark) -> note, notice, denote",
+        "confusable": [
+          "devote"
+        ],
+        "topic_cluster": "Language"
+      }
+    },
+    {
+      "word": "depict",
+      "phonetic": "/dɪˈpɪkt/",
+      "en_definition": "To depict something means to describe it in words or show it in art.",
+      "synonyms": [
+        {
+          "word": "portray",
+          "note": "show in a picture"
+        },
+        {
+          "word": "describe",
+          "note": "give details"
+        },
+        {
+          "word": "represent",
+          "note": "stand for"
+        }
+      ],
+      "zh_definition": "描绘；描述",
+      "examples": [
+        "The novel depicts daily life in a rapidly changing city."
+      ],
+      "clues": {
+        "root_hint": "pict- (paint) -> picture, depict, picturesque",
+        "confusable": [
+          "deposit"
+        ],
+        "topic_cluster": "Culture"
+      }
+    },
+    {
+      "word": "deplete",
+      "phonetic": "/dɪˈpliːt/",
+      "en_definition": "To deplete a resource means to use it up so that less remains.",
+      "synonyms": [
+        {
+          "word": "exhaust",
+          "note": "use completely"
+        },
+        {
+          "word": "use up",
+          "note": "plain phrase"
+        },
+        {
+          "word": "reduce",
+          "note": "make smaller"
+        }
+      ],
+      "zh_definition": "耗尽；使枯竭",
+      "examples": [
+        "Overfishing can deplete fish stocks within a decade."
+      ],
+      "clues": {
+        "root_hint": "plere (fill) -> complete, deplete, replenish",
+        "confusable": [
+          "delegate"
+        ],
+        "topic_cluster": "Environment"
+      }
+    },
+    {
+      "word": "derive",
+      "phonetic": "/dɪˈraɪv/",
+      "en_definition": "To derive something from a source means to obtain or develop it from that source.",
+      "synonyms": [
+        {
+          "word": "obtain",
+          "note": "get from"
+        },
+        {
+          "word": "originate",
+          "note": "come from"
+        },
+        {
+          "word": "extract",
+          "note": "take out"
+        }
+      ],
+      "zh_definition": "获得；起源于",
+      "examples": [
+        "Much of the region’s income derives from tourism."
+      ],
+      "clues": {
+        "root_hint": "riv- (stream) -> rival, derive, arrive",
+        "confusable": [
+          "deprive"
+        ],
+        "topic_cluster": "Source"
+      }
+    },
+    {
+      "word": "despite",
+      "phonetic": "/dɪˈspaɪt/",
+      "en_definition": "Despite introduces a fact that contrasts with the main statement.",
+      "synonyms": [
+        {
+          "word": "in spite of",
+          "note": "same meaning"
+        },
+        {
+          "word": "notwithstanding",
+          "note": "formal"
+        },
+        {
+          "word": "regardless of",
+          "note": "without being affected by"
+        }
+      ],
+      "zh_definition": "尽管；不管",
+      "examples": [
+        "Despite limited funding, the team completed the research."
+      ],
+      "clues": {
+        "root_hint": "despect- (look down) -> despise, despite",
+        "confusable": [
+          "despite"
+        ],
+        "topic_cluster": "Contrast"
+      }
+    },
+    {
+      "word": "detect",
+      "phonetic": "/dɪˈtekt/",
+      "en_definition": "To detect something means to discover or notice it, especially when it is not obvious.",
+      "synonyms": [
+        {
+          "word": "discover",
+          "note": "find"
+        },
+        {
+          "word": "notice",
+          "note": "become aware"
+        },
+        {
+          "word": "identify",
+          "note": "recognise"
+        }
+      ],
+      "zh_definition": "察觉；探测",
+      "examples": [
+        "Sensors can detect small changes in water quality."
+      ],
+      "clues": {
+        "root_hint": "tect- (cover) -> detect, protect, detective",
+        "confusable": [
+          "defect"
+        ],
+        "topic_cluster": "Research"
+      }
+    },
+    {
+      "word": "devise",
+      "phonetic": "/dɪˈvaɪz/",
+      "en_definition": "To devise a plan or method means to invent it carefully in the mind.",
+      "synonyms": [
+        {
+          "word": "invent",
+          "note": "create new"
+        },
+        {
+          "word": "design",
+          "note": "plan structure"
+        },
+        {
+          "word": "develop",
+          "note": "gradually work out"
+        }
+      ],
+      "zh_definition": "设计；想出",
+      "examples": [
+        "Communities devised a low-cost system for collecting rainwater."
+      ],
+      "clues": {
+        "root_hint": "vid- (divide) -> device, devise, division",
+        "confusable": [
+          "devote"
+        ],
+        "topic_cluster": "Innovation"
+      }
+    },
+    {
+      "word": "diminish",
+      "phonetic": "/dɪˈmɪnɪʃ/",
+      "en_definition": "To diminish means to make or become smaller in size, importance, or amount.",
+      "synonyms": [
+        {
+          "word": "reduce",
+          "note": "make smaller"
+        },
+        {
+          "word": "lessen",
+          "note": "become weaker"
+        },
+        {
+          "word": "decrease",
+          "note": "go down"
+        }
+      ],
+      "zh_definition": "减少；削弱",
+      "examples": [
+        "The importance of local markets has not diminished over time."
+      ],
+      "clues": {
+        "root_hint": "min- (small) -> minute, diminish, minority",
+        "confusable": [
+          "dilemma"
+        ],
+        "topic_cluster": "Change"
+      }
+    }
+  ]
+}

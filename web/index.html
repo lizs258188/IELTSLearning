@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="api-token" content="__API_TOKEN__">
+<title>IELTS Vocabulary</title>
+<link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+<aside id="sidebar" aria-label="Sidebar">
+  <div class="side-inner">
+    <h3 data-i18n="activity"></h3>
+    <div id="heatmap"></div>
+    <h3 data-i18n="source"></h3>
+    <select id="sourceFilter"></select>
+    <details data-list="favorites"><summary>⭐ <span data-i18n="favorites"></span></summary><div class="wordlist"></div></details>
+    <details data-list="stubborn"><summary><span data-i18n="stubborn"></span></summary><div class="wordlist"></div></details>
+    <nav>
+      <button data-open="import" data-i18n="importJson"></button>
+      <button data-open="export" data-i18n="export"></button>
+      <button data-open="guide"><span data-i18n="guide"></span> <kbd>?</kbd></button>
+      <button data-open="settings" data-i18n="settings"></button>
+      <button class="themeBtn" data-i18n="toggleTheme"></button>
+    </nav>
+  </div>
+</aside>
+
+<header>
+  <div class="group">
+    <button id="menuBtn" class="icon" aria-label="Menu">☰</button>
+    <select id="modeSelect" class="pill"></select>
+    <select id="favLoad" class="pill" hidden></select>
+  </div>
+  <div class="group">
+    <span id="counter" class="meta"></span>
+    <span id="audioStatus" class="meta"></span>
+    <button id="timer" class="pill"></button>
+    <button id="langBtn" class="pill"></button>
+    <button class="themeBtn icon" aria-label="Theme">◐</button>
+  </div>
+</header>
+
+<main>
+  <div id="banner" hidden></div>
+  <section id="card" aria-live="polite"></section>
+  <div id="tagBar" hidden></div>
+  <section id="clues" hidden></section>
+  <div id="actions"></div>
+</main>
+
+<input id="spellInput" lang="en" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false">
+<div id="modal" hidden><div class="dialog" role="dialog" aria-modal="true">
+  <div class="dialog-head"><h2 id="modalTitle"></h2><button id="modalClose" class="icon" aria-label="Close">✕</button></div>
+  <div id="modalBody"></div>
+</div></div>
+<div id="toasts"></div>
+
+<script type="module" src="/js/main.js"></script>
+</body>
+</html>

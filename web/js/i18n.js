@@ -1,0 +1,66 @@
+const S = {
+  en: {
+    balanced: 'Balanced', new_first: 'New Words First', review_low: 'Review: Low Cognitive Load',
+    review_high: 'Review: High Cognitive Load', favorites: 'Favorites Only', deck: 'Passage review',
+    all: 'All favorites', low: 'Low load', high: 'High load',
+    activity: 'Study activity, last 90 days', source: 'Deck / source', allSources: 'All sources',
+    stubborn: 'Stubborn words', importJson: 'Import JSON', export: 'Export', guide: 'User guide',
+    settings: 'Settings', toggleTheme: 'Light / Dark theme', audio: 'Audio cached', offline: 'offline',
+    flip: 'Show answer', again: 'Again', hard: 'Hard', good: 'Good', spell: 'Spelling', recognise: 'Recognition',
+    clues: 'Clues', mastered: 'Mastered', undo: 'Undo', replay: 'Play audio', star: 'Favorite',
+    zhHint: 'Chinese: press C or hover', hint: 'Hint',
+    typeHint: 'Type the word. Shortcuts need Ctrl while typing.',
+    giveUp: 'Press Space or Enter again to give up', ime: 'Switch your keyboard to English to spell',
+    doneTitle: 'Session complete', emptyTitle: 'Nothing to study here yet',
+    emptyBody: 'Try another mode or source, or import more words.', restart: 'New session',
+    root: 'Root and affix', chain: 'Paraphrase chain', confusable: 'Look-alike words',
+    cluster: 'Same passage or topic', reviewCluster: 'Review this passage', studyNow: 'Study next',
+    notInLib: 'is not in your library yet.', add: 'Add to queue', none: 'Nothing here yet.',
+    masteredToast: 'marked as mastered. Press Z to undo.', nothingUndo: 'Nothing to undo',
+    voiceWarn: 'No British voice was found, so offline audio uses: ',
+    imported: 'imported via Agent', updated: 'updated via Agent', queued: 'added to the queue',
+    copyPrompt: 'Copy AI Extraction Prompt', copied: 'Copied', paste: 'Paste the JSON here',
+    preview: 'Preview', confirm: 'Confirm import', pNew: 'New', pAppend: 'Append / fill',
+    pSkip: 'Skipped (mastered)', pSame: 'Unchanged', pErr: 'Errors', done: 'Import finished',
+    scope: 'Which words', format: 'Format', scope_favorites: 'Favorites', scope_stubborn: 'Stubborn words',
+    scope_source: 'By source tag', scope_learned: 'All learned', scope_all: 'Everything', save: 'Save file', savedTo: 'Saved to',
+    hotkey: 'Quick-lookup hotkey', timerMode: 'Timer', pomodoro: '25-minute Pomodoro', elapsed: 'Elapsed time',
+    resetTimer: 'Reset timer', token: 'API token for external agents', copy: 'Copy', apply: 'Save settings',
+    lookup: 'Look up a word…', spotHint: 'Enter: add to queue · Ctrl+Enter: favorite · ↑↓: choose · Ctrl+R: replay · Esc: close',
+    noMatch: 'Not in your library. Press Enter to add it.', starred: 'added to favorites',
+  },
+  zh: {
+    balanced: '均衡模式', new_first: '新词优先', review_low: '复习：低认知负荷', review_high: '复习：高认知负荷',
+    favorites: '仅收藏', deck: '文章词汇复习', all: '全部收藏', low: '低负荷', high: '高负荷',
+    activity: '近 90 天学习记录', source: '词库 / 来源', allSources: '全部来源', stubborn: '顽固词',
+    importJson: '导入 JSON', export: '导出', guide: '使用指南', settings: '设置', toggleTheme: '浅色 / 深色主题',
+    audio: '已缓存音频', offline: '离线',
+    flip: '显示答案', again: '不认识', hard: '模糊', good: '认识', spell: '拼写', recognise: '认读',
+    clues: '线索', mastered: '已掌握', undo: '撤销', replay: '播放发音', star: '收藏',
+    zhHint: '中文释义：按 C 或悬停', hint: '提示', typeHint: '请输入单词。输入时快捷键需加 Ctrl。',
+    giveUp: '再按一次空格或回车放弃', ime: '请切换到英文输入法进行拼写',
+    doneTitle: '本轮完成', emptyTitle: '这里暂时没有可学的单词', emptyBody: '换一个模式或来源，或导入更多单词。',
+    restart: '开始新一轮', root: '词根词缀', chain: '同义替换链', confusable: '形近易混词',
+    cluster: '同一文章 / 主题', reviewCluster: '复习本篇词汇', studyNow: '下一个学它',
+    notInLib: '尚未收录。', add: '加入队列', none: '暂无内容。',
+    masteredToast: '已标记为掌握。按 Z 撤销。', nothingUndo: '没有可撤销的操作',
+    voiceWarn: '未找到英式语音，离线发音使用：', imported: '个单词由 Agent 导入', updated: '个单词由 Agent 更新',
+    queued: '已加入队列', copyPrompt: '复制 AI 提取提示词', copied: '已复制', paste: '在此粘贴 JSON',
+    preview: '预览', confirm: '确认导入', pNew: '新增', pAppend: '追加 / 补全', pSkip: '跳过（已掌握）',
+    pSame: '无变化', pErr: '错误', done: '导入完成',
+    scope: '导出范围', format: '格式', scope_favorites: '收藏', scope_stubborn: '顽固词', scope_source: '按来源标签',
+    scope_learned: '全部已学', scope_all: '全部单词', save: '保存文件', savedTo: '已保存到',
+    hotkey: '快速查词热键', timerMode: '计时器', pomodoro: '25 分钟番茄钟', elapsed: '累计用时',
+    resetTimer: '重置计时', token: '外部 Agent 的 API 令牌', copy: '复制', apply: '保存设置',
+    lookup: '查单词…', spotHint: 'Enter 加入队列 · Ctrl+Enter 收藏 · ↑↓ 选择 · Ctrl+R 重播 · Esc 关闭',
+    noMatch: '词库中没有。按 Enter 添加。', starred: '已收藏',
+  },
+};
+let lang = 'en';
+export const getLang = () => lang;
+export const t = (key) => S[lang][key] ?? S.en[key] ?? key;
+export function setLang(next) {
+  lang = next === 'zh' ? 'zh' : 'en';
+  document.documentElement.lang = lang === 'zh' ? 'zh-CN' : 'en';
+  document.querySelectorAll('[data-i18n]').forEach((el) => { el.textContent = t(el.dataset.i18n); });
+}
